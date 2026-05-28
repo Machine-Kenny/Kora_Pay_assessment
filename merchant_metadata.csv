@@ -1,0 +1,21 @@
+merchant_id,merchant_name,country,category,size,tier,activation_date,account_manager,ever_disputed
+M001,Kora Retail,NG,retail,large,enterprise,2021-03-15,Amaka O.,False
+M002,Savanna Foods,KE,food,large,enterprise,2020-11-01,Brian M.,True
+M003,Accra Logistics,GH,logistics,large,enterprise,2021-07-22,Amaka O.,False
+M004,Kampala Wholesale,UG,wholesale,large,enterprise,2022-01-10,Fatima K.,False
+M005,Lagos Micro,NG,retail,medium,growth,2022-06-01,Brian M.,False
+M006,Nairobi Pharma,KE,healthcare,medium,growth,2022-09-14,Fatima K.,True
+M007,Dar Textiles,TZ,retail,medium,growth,2023-02-28,Amaka O.,False
+M008,Abuja Tech Parts,NG,wholesale,medium,growth,2022-04-05,Brian M.,False
+M009,Kumasi Grocers,GH,food,medium,growth,2023-01-20,Fatima K.,False
+M010,Mombasa Freight,KE,logistics,medium,growth,2021-12-01,Amaka O.,True
+M011,Enugu Salon,NG,services,small,basic,2023-05-10,Brian M.,False
+M012,Kampala Phones,UG,retail,small,basic,2023-03-01,Fatima K.,False
+M013,Accra Tailors,GH,services,small,basic,2023-07-15,Amaka O.,False
+M014,Nairobi Prints,KE,services,small,basic,2022-11-30,Brian M.,False
+M015,Lagos Agrimart,NG,food,small,basic,2023-08-01,Fatima K.,True
+M016,Dar Fast Courier,TZ,logistics,medium,growth,2024-04-01,Amaka O.,False
+M017,Ibadan Electronics,NG,retail,medium,growth,2022-07-01,Brian M.,False
+M018,Accra MedSupply,GH,healthcare,medium,growth,2021-09-01,Fatima K.,False
+M019,Nairobi Scaling Co,KE,retail,medium,growth,2023-06-01,Amaka O.,False
+M020,Kano Grains,NG,food,large,enterprise,2020-05-01,Fatima K.,False

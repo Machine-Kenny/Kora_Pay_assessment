@@ -1,0 +1,18 @@
+# Excluded as requested
+read_pdf.py
+
+# Virtual environments
+.venv/
+.venv-1/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
